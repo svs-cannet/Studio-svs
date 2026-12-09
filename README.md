@@ -1,4 +1,4 @@
-# studio-svs.fr
+# svs-studio.fr
 
 Site vitrine de SVS (Le Cannet-des-Maures), hébergé sur GitHub Pages.
 

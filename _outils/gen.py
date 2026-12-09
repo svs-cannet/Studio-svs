@@ -69,8 +69,8 @@ def page(fname, title, desc, body):
 <meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="{img('hero', True) if img('hero').startswith('http') else 'https://studio-svs.fr/' + img('hero')}">
-<link rel="canonical" href="https://studio-svs.fr/{'' if fname == 'index.html' else fname}">
+<meta property="og:image" content="{img('hero', True) if img('hero').startswith('http') else 'https://svs-studio.fr/' + img('hero')}">
+<link rel="canonical" href="https://svs-studio.fr/{'' if fname == 'index.html' else fname}">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -396,5 +396,5 @@ page("mentions-legales.html", "Mentions légales | SVS", "Mentions légales du s
 with open(os.path.join(OUT, "favicon.svg"), "w") as f:
     f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#15141a"/><text x="32" y="41" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#d3a259" text-anchor="middle">SVS</text></svg>')
 with open(os.path.join(OUT, "CNAME"), "w") as f:
-    f.write("studio-svs.fr\n")
+    f.write("svs-studio.fr\n")
 print("ok")
