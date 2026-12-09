@@ -107,6 +107,10 @@ def page(fname, title, desc, body):
       <p>83 impasse du Vallon des Fourches<br>83340 Le Cannet-des-Maures</p>
     </div>
     <div>
+      <h4>Contact</h4>
+      <p><a href="tel:+33783966649">07 83 96 66 49</a><br><a href="mailto:sallesvs@yahoo.com">sallesvs@yahoo.com</a></p>
+    </div>
+    <div>
       <h4>Plan du site</h4>
       <p><a href="index.html">Accueil</a><br>{'<br>'.join(f'<a href="{h}">{e(t)}</a>' for h, t in NAV)}</p>
     </div>
@@ -383,7 +387,7 @@ page("reserver.html", "Réserver | SVS Le Cannet-des-Maures",
 legal = """<section class="page-hero"><div class="wrap narrow">
 <h1>Mentions légales</h1>
 <h3>Éditeur du site</h3>
-<p>SVS — [raison sociale, forme juridique, capital]<br>[adresse du siège]<br>SIRET : 821 263 548 00033<br>Directeur de la publication : Boris Encinas<br>Contact : [e-mail / téléphone]</p>
+<p>Boris Encinas, entrepreneur individuel (EI), nom commercial SVS<br>83 impasse du Vallon des Fourches, 83340 Le Cannet-des-Maures<br>SIRET : 821 263 548 00033<br>Directeur de la publication : Boris Encinas<br>Téléphone : <a href="tel:+33783966649">07 83 96 66 49</a><br>E-mail : <a href="mailto:sallesvs@yahoo.com">sallesvs@yahoo.com</a></p>
 <h3>Hébergement</h3>
 <p>GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
 <h3>Données personnelles</h3>
