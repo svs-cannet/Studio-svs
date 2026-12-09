@@ -1,0 +1,19 @@
+name: Rapatrier les photos Solo
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/photos.yml", "_outils/telecharger_photos.py"]
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 _outils/telecharger_photos.py .
+      - run: python3 _outils/gen.py .
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Photos rapatriées depuis Solo" && git push)
