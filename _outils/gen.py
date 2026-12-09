@@ -57,6 +57,14 @@ NAV = [("nos-activites.html", "Nos activités"), ("les-studios.html", "Les studi
        ("social-club.html", "Social Club"), ("reserver.html", "Réserver")]
 
 
+JSONLD = """<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":["SportsActivityLocation","HealthClub"],"name":"Studio de coaching SVS","url":"https://svs-studio.fr/","telephone":"+33783966649","email":"sallesvs@yahoo.com","image":"https://svs-studio.fr/images/hero.webp","description":"Salle de sport et coaching sportif au Cannet-des-Maures : Hyrox, musculation, Boxfit, Pilates, Reformer, yoga, sport santé.","address":{"@type":"PostalAddress","streetAddress":"83 impasse du Vallon des Fourches","postalCode":"83340","addressLocality":"Le Cannet-des-Maures","addressCountry":"FR"},"sameAs":["https://member-app.deciplus.pro/salle-svs"]},
+{"@type":["SportsActivityLocation","HealthClub"],"name":"SVS Studio Wellness","url":"https://svs-studio.fr/les-studios.html","telephone":"+33783966649","description":"Studio Pilates, Reformer, yoga et atelier du dos au Cannet-des-Maures.","address":{"@type":"PostalAddress","streetAddress":"Les Terrasses de la Gare","postalCode":"83340","addressLocality":"Le Cannet-des-Maures","addressCountry":"FR"}}
+]}
+</script>"""
+
+
 def page(fname, title, desc, body):
     nav = "".join(
         f'<a href="{h}"{" aria-current=\"page\"" if h == fname else ""}>{e(t)}</a>' for h, t in NAV)
@@ -76,6 +84,7 @@ def page(fname, title, desc, body):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=Nunito+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+{JSONLD if fname == 'index.html' else ''}
 </head>
 <body>
 <header class="site-header">
@@ -251,8 +260,8 @@ home = f"""<section class="hero" style="--bg:url('{img('hero', True)}')">
 
 {cta('Et si c’était votre tour ?', 'Que vous souhaitiez retrouver le plaisir de bouger, reprendre confiance ou préparer un objectif, notre équipe vous accompagne.', 'Réserver ma séance découverte')}
 """
-page("index.html", "SVS | Coaching sportif, HYROX, Pilates & Reformer au Cannet-des-Maures",
-     "SVS, deux studios et un seul abonnement au Cannet-des-Maures : coaching sportif, Hyrox, Pilates, Reformer, yoga et sport santé. Première séance offerte.", home)
+page("index.html", "SVS | Salle de sport & coaching au Cannet-des-Maures : Hyrox, Pilates, Reformer",
+     "SVS, salle de sport au Cannet-des-Maures : deux studios, un seul abonnement. Coaching sportif, Hyrox, Pilates, Reformer, yoga et sport santé. Première séance offerte.", home)
 
 # ---------------- Activités ----------------
 ACT = [
