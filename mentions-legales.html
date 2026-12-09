@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mentions légales | SVS</title>
+<meta name="description" content="Mentions légales du site SVS.">
+<meta property="og:title" content="Mentions légales | SVS">
+<meta property="og:description" content="Mentions légales du site SVS.">
+<meta property="og:image" content="https://cdn.soloist.ai/1295e659-0a60-41f0-b3bf-bfbbee9780d5/14b56269-fe19-45dd-a6c1-ee5596b4833d_2048x2048.webp">
+<link rel="canonical" href="https://studio-svs.fr/mentions-legales.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=Nunito+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html" aria-label="SVS, accueil">SVS</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav" class="nav"><a href="nos-activites.html">Nos activités</a><a href="les-studios.html">Les studios</a><a href="social-club.html">Social Club</a><a href="reserver.html">Réserver</a>
+      <a class="btn btn-small" href="https://member-app.deciplus.pro/salle-svs" target="_blank" rel="noopener">Séance découverte</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-hero"><div class="wrap narrow">
+<h1>Mentions légales</h1>
+<h3>Éditeur du site</h3>
+<p>SVS — [raison sociale, forme juridique, capital]<br>[adresse du siège]<br>SIRET : [à compléter]<br>Directeur de la publication : Boris Encinas<br>Contact : [e-mail / téléphone]</p>
+<h3>Hébergement</h3>
+<p>GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+<h3>Données personnelles</h3>
+<p>Ce site ne dépose pas de cookie et ne collecte aucune donnée personnelle. Les réservations sont gérées sur la plateforme Deciplus, soumise à sa propre politique de confidentialité.</p>
+<h3>Crédits photos</h3>
+<p>Photos SVS. Certaines illustrations du Social Club : Unsplash.</p>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="index.html">SVS</a>
+      <p>Coaching sportif, Hyrox, Pilates &amp; Reformer au Cannet-des-Maures.</p>
+    </div>
+    <div>
+      <h4>Studio Wellness</h4>
+      <p>Les Terrasses de la Gare<br>83340 Le Cannet-des-Maures</p>
+    </div>
+    <div>
+      <h4>Studio Coaching</h4>
+      <p>83 impasse du Vallon des Fourches<br>83340 Le Cannet-des-Maures</p>
+    </div>
+    <div>
+      <h4>Plan du site</h4>
+      <p><a href="index.html">Accueil</a><br><a href="nos-activites.html">Nos activités</a><br><a href="les-studios.html">Les studios</a><br><a href="social-club.html">Social Club</a><br><a href="reserver.html">Réserver</a></p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">© 2026 SVS · <a href="mentions-legales.html">Mentions légales</a></div>
+</footer>
+<script>
+  const b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
+  b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);});
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
